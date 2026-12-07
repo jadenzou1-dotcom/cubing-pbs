@@ -8,7 +8,7 @@ Personal-best averages, with the full solve list and stats behind each one. New 
 |---|---|---|---|
 | **single** | **9.53** | 2026-11-29 | [details](stats/single/single_2026-11-29.md) |
 | **ao5** | **11.80** | 2026-11-27 | [details](stats/ao5/ao5_2026-11-27.md) |
-| **ao12** | **13.16** | 2026-11-18 | [details](stats/ao12/ao12_2026-11-18.md) |
+| **ao12** | **12.62** | 2026-12-06 (#4) | [details](stats/ao12/ao12_2026-12-06_4.md) |
 | **ao25** | **13.52** | 2026-11-18 | [details](stats/ao25/ao25_2026-11-18.md) |
 | **ao50** | **13.78** | 2026-11-18 | [details](stats/ao50/ao50_2026-11-18.md) |
 | **ao100** | **14.18** | 2026-11-18 (#2) | [details](stats/ao100/ao100_2026-11-18_2.md) |
@@ -48,7 +48,11 @@ Newest first. Each new PB pushes the older ones down.
 
 | Date | Time | Improvement | σ | σ / mean | Stats |
 |---|---|---|---|---|---|
-| 2026-11-18 | **13.16** | −0.02 | 1.38 | 10.5% | [details](stats/ao12/ao12_2026-11-18.md) |
+| 2026-12-06 (#4) | **12.62** | −0.36 | 1.32 | 10.4% | [details](stats/ao12/ao12_2026-12-06_4.md) |
+| 2026-12-06 (#3) | 12.98 | −0.07 | 1.71 | 13.0% | [details](stats/ao12/ao12_2026-12-06_3.md) |
+| 2026-12-06 (#2) | 13.05 | −0.05 | 1.75 | 13.3% | [details](stats/ao12/ao12_2026-12-06_2.md) |
+| 2026-12-06 | 13.10 | −0.06 | 1.75 | 13.3% | [details](stats/ao12/ao12_2026-12-06.md) |
+| 2026-11-18 | 13.16 | −0.02 | 1.38 | 10.5% | [details](stats/ao12/ao12_2026-11-18.md) |
 | 2026-11-17 | 13.18 | −0.06 | 1.67 | 12.6% | [details](stats/ao12/ao12_2026-11-17.md) |
 | 2026-11-12 | 13.24 | −0.29 | 1.48 | 11.2% | [details](stats/ao12/ao12_2026-11-12.md) |
 | 2026-11-11 | 13.53 | −0.22 | 1.47 | 10.7% | [details](stats/ao12/ao12_2026-11-11.md) |
