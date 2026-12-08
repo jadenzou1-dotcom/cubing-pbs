@@ -30,10 +30,11 @@ Fast results that weren't PBs, newest first. Click an event to show or hide it. 
 </details>
 
 <details>
-<summary><b>ao5</b> · 8</summary>
+<summary><b>ao5</b> · 9</summary>
 
 | Date | Time |
 |---|---|
+| [2026-12-08](#ao5-2026-12-08--1213) | **12.13** |
 | [2026-11-16](#ao5-2026-11-16--1211) | **12.11** |
 | [2026-11-07](#ao5-2026-11-07--1287) | **12.87** |
 | [2026-11-04 (#3)](#ao5-2026-11-04-3--1360) | **13.60** |
@@ -187,6 +188,16 @@ U' R' U R' F R F' R // pair 4 (red-green)
 (F R U R' U' S R U R' U' f') // OLL
 U (R' U' R U D' R2 U R' U R U' R U' R2 D) U2 // PLL (Gb)
 ```
+
+### ao5 2026-12-08 — 12.13
+
+| # | Time | Scramble |
+|---|---|---|
+| 1 | (14.86) | `B U B2 L2 D2 L2 U L B U2 D R2 F2 U2 D B2 L2 F2 L2 D' F2` |
+| 2 | **12.69** | `R B2 R' B2 L2 D2 L B2 R U2 F2 B' U R' B R F2 L F2 U'` |
+| 3 | (11.47) | `U' R2 U' F2 L2 U' R2 D B2 D R D B' L2 B2 L D R2 B' U2` |
+| 4 | **11.79** | `L B' L2 U' R' L2 F' U L' D2 L2 F L2 F' R2 U2 F' U2 D2 B2` |
+| 5 | **11.92** | `D F' D2 L2 F R2 U2 B D2 B F2 L2 D' F2 U F2 U L' F' D2` |
 
 ### ao5 2026-11-16 — 12.11
 
