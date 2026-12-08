@@ -6,7 +6,7 @@ Personal-best averages, with the full solve list and stats behind each one. New 
 
 | Event | PB | Date | Stats |
 |---|---|---|---|
-| **single** | **9.53** | 2026-11-29 | [details](stats/single/single_2026-11-29.md) |
+| **single** | **8.88** | 2026-12-08 | [details](stats/single/single_2026-12-08.md) |
 | **ao5** | **11.80** | 2026-11-27 | [details](stats/ao5/ao5_2026-11-27.md) |
 | **ao12** | **12.62** | 2026-12-06 (#4) | [details](stats/ao12/ao12_2026-12-06_4.md) |
 | **ao25** | **13.52** | 2026-11-18 | [details](stats/ao25/ao25_2026-11-18.md) |
@@ -25,7 +25,8 @@ Newest first. Each new PB pushes the older ones down.
 
 | Date | Time | Improvement | σ | σ / mean | Stats |
 |---|---|---|---|---|---|
-| 2026-11-29 | **9.53** | −0.22 | — | — | [details](stats/single/single_2026-11-29.md) |
+| 2026-12-08 | **8.88** | −0.65 | — | — | [details](stats/single/single_2026-12-08.md) |
+| 2026-11-29 | 9.53 | −0.22 | — | — | [details](stats/single/single_2026-11-29.md) |
 | 2026-11-08 | 9.75 | −0.15 | — | — | [details](stats/single/single_2026-11-08.md) |
 | 2026-09-25 | 9.90 | first recorded | — | — | [details](stats/single/single_2026-09-25.md) |
 
