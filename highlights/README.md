@@ -5,10 +5,11 @@ Fast results that weren't PBs, newest first. Click an event to show or hide it. 
 [← all records](../README.md)
 
 <details open>
-<summary><b>single</b> · 16</summary>
+<summary><b>single</b> · 17</summary>
 
 | Date | Time |
 |---|---|
+| [2026-12-08](#single-2026-12-08--972) | **9.72** |
 | [2026-12-07](#single-2026-12-07--968) | **9.68** |
 | [2026-12-01](#single-2026-12-01--961) | **9.61** |
 | [2026-11-21](#single-2026-11-21--977) | **9.77** |
@@ -54,6 +55,12 @@ Fast results that weren't PBs, newest first. Click an event to show or hide it. 
 </details>
 
 ## Details
+
+### single 2026-12-08 — 9.72
+
+**Scramble:** `D2 R' D2 F2 L' R' F2 L' R2 D2 R F D' U2 F U2 B D2 L2 B2`
+
+_No reconstruction yet._
 
 ### single 2026-12-07 — 9.68
 
